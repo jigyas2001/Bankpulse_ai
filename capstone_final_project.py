@@ -49,7 +49,7 @@ if not os.path.exists(DATA_FILE) and os.path.exists(os.path.join(BASE, "D4_Annua
     DATA_FILE = os.path.join(BASE, "D4_Annual_Modelling_Dataset_v2.csv")
 
 PILLAR3_FILE = os.path.join(BASE, "D4", "D4_Pillar3_Ratios.csv")
-OUTPUT = os.path.join(BASE, "BankPulse_AI_Outputs")
+OUTPUT = os.path.join(BASE, "BankPulse_AI_Outputs") if os.path.exists(os.path.join(BASE, "BankPulse_AI_Outputs")) else BASE
 EXTERNAL_DATA_DIR = os.path.join(BASE, "BankPulse_AI_External_Data")
 SOURCE_CONFIG_FILE = os.path.join(EXTERNAL_DATA_DIR, "source_config.json")
 FETCH_LOG_FILE = os.path.join(EXTERNAL_DATA_DIR, "fetch_log.csv")
@@ -66,6 +66,8 @@ OFFICIAL_NEWS_FEEDS = [
     {"name": "SEBI Updates", "url": "https://www.sebi.gov.in/sebirss.xml"},
 ]
 STOCK_PRICE_FILE = os.path.join(BASE, "D6", "Stock_Data", "D6_Stock_Prices.xlsx")
+if not os.path.exists(STOCK_PRICE_FILE) and os.path.exists(os.path.join(BASE, "D6_Stock_Prices.xlsx")):
+    STOCK_PRICE_FILE = os.path.join(BASE, "D6_Stock_Prices.xlsx")
 os.makedirs(EXTERNAL_DATA_DIR, exist_ok=True)
 
 TOP_FILE = os.path.join(OUTPUT, "BankPulse_Top_10_Percent_Anomalies.csv")
