@@ -1,0 +1,201 @@
+Bank,Reporting_Period,IQR_Anomaly,Isolation_Forest_Flag,LOF_Flag,Methods_Flagged,Agreement_Category
+AU Small Finance,2017-03-31,True,True,True,3,All Three Methods
+AU Small Finance,2018-03-31,False,False,False,0,No Anomaly
+AU Small Finance,2019-03-31,False,False,False,0,No Anomaly
+AU Small Finance,2020-03-31,False,False,False,0,No Anomaly
+AU Small Finance,2021-03-31,False,False,False,0,No Anomaly
+AU Small Finance,2022-03-31,False,False,False,0,No Anomaly
+AU Small Finance,2023-03-31,False,False,False,0,No Anomaly
+AU Small Finance,2024-03-31,False,False,False,0,No Anomaly
+AU Small Finance,2025-03-31,False,False,False,0,No Anomaly
+AU Small Finance,2026-03-31,False,False,False,0,No Anomaly
+Axis Bank,2017-03-31,False,False,False,0,No Anomaly
+Axis Bank,2018-03-31,False,False,False,0,No Anomaly
+Axis Bank,2019-03-31,False,False,False,0,No Anomaly
+Axis Bank,2020-03-31,False,False,False,0,No Anomaly
+Axis Bank,2021-03-31,False,False,False,0,No Anomaly
+Axis Bank,2022-03-31,False,False,False,0,No Anomaly
+Axis Bank,2023-03-31,False,False,False,0,No Anomaly
+Axis Bank,2024-03-31,False,False,False,0,No Anomaly
+Axis Bank,2025-03-31,False,False,False,0,No Anomaly
+Axis Bank,2026-03-31,False,False,False,0,No Anomaly
+Bandhan Bank,2017-03-31,True,True,True,3,All Three Methods
+Bandhan Bank,2018-03-31,False,True,False,1,One Method Only
+Bandhan Bank,2019-03-31,True,True,True,3,All Three Methods
+Bandhan Bank,2020-03-31,True,True,True,3,All Three Methods
+Bandhan Bank,2021-03-31,False,False,False,0,No Anomaly
+Bandhan Bank,2022-03-31,False,False,False,0,No Anomaly
+Bandhan Bank,2023-03-31,False,False,False,0,No Anomaly
+Bandhan Bank,2024-03-31,False,False,False,0,No Anomaly
+Bandhan Bank,2025-03-31,False,False,False,0,No Anomaly
+Bandhan Bank,2026-03-31,False,False,False,0,No Anomaly
+Bank of Baroda,2017-03-31,False,False,False,0,No Anomaly
+Bank of Baroda,2018-03-31,False,False,False,0,No Anomaly
+Bank of Baroda,2019-03-31,False,False,False,0,No Anomaly
+Bank of Baroda,2020-03-31,False,False,False,0,No Anomaly
+Bank of Baroda,2021-03-31,False,False,False,0,No Anomaly
+Bank of Baroda,2022-03-31,False,False,False,0,No Anomaly
+Bank of Baroda,2023-03-31,False,False,False,0,No Anomaly
+Bank of Baroda,2024-03-31,False,False,False,0,No Anomaly
+Bank of Baroda,2025-03-31,False,False,False,0,No Anomaly
+Bank of Baroda,2026-03-31,False,False,False,0,No Anomaly
+Bank of India,2017-03-31,False,False,False,0,No Anomaly
+Bank of India,2018-03-31,True,False,False,1,One Method Only
+Bank of India,2019-03-31,False,False,True,1,One Method Only
+Bank of India,2020-03-31,False,False,False,0,No Anomaly
+Bank of India,2021-03-31,False,False,False,0,No Anomaly
+Bank of India,2022-03-31,False,False,False,0,No Anomaly
+Bank of India,2023-03-31,False,False,False,0,No Anomaly
+Bank of India,2024-03-31,False,False,False,0,No Anomaly
+Bank of India,2025-03-31,False,False,False,0,No Anomaly
+Bank of India,2026-03-31,False,False,False,0,No Anomaly
+Bank of Maha,2017-03-31,True,True,True,3,All Three Methods
+Bank of Maha,2018-03-31,False,False,False,0,No Anomaly
+Bank of Maha,2019-03-31,True,True,True,3,All Three Methods
+Bank of Maha,2020-03-31,False,False,False,0,No Anomaly
+Bank of Maha,2021-03-31,False,False,False,0,No Anomaly
+Bank of Maha,2022-03-31,False,False,False,0,No Anomaly
+Bank of Maha,2023-03-31,False,False,False,0,No Anomaly
+Bank of Maha,2024-03-31,False,False,False,0,No Anomaly
+Bank of Maha,2025-03-31,False,False,False,0,No Anomaly
+Bank of Maha,2026-03-31,False,False,False,0,No Anomaly
+Canara Bank,2017-03-31,False,False,False,0,No Anomaly
+Canara Bank,2018-03-31,False,False,False,0,No Anomaly
+Canara Bank,2019-03-31,False,False,False,0,No Anomaly
+Canara Bank,2020-03-31,False,False,False,0,No Anomaly
+Canara Bank,2021-03-31,False,False,False,0,No Anomaly
+Canara Bank,2022-03-31,False,False,False,0,No Anomaly
+Canara Bank,2023-03-31,False,False,False,0,No Anomaly
+Canara Bank,2024-03-31,False,False,False,0,No Anomaly
+Canara Bank,2025-03-31,False,False,False,0,No Anomaly
+Canara Bank,2026-03-31,False,False,False,0,No Anomaly
+Federal Bank,2017-03-31,False,False,False,0,No Anomaly
+Federal Bank,2018-03-31,False,False,False,0,No Anomaly
+Federal Bank,2019-03-31,False,False,False,0,No Anomaly
+Federal Bank,2020-03-31,False,False,False,0,No Anomaly
+Federal Bank,2021-03-31,False,False,False,0,No Anomaly
+Federal Bank,2022-03-31,False,False,False,0,No Anomaly
+Federal Bank,2023-03-31,False,False,False,0,No Anomaly
+Federal Bank,2024-03-31,False,False,False,0,No Anomaly
+Federal Bank,2025-03-31,False,False,False,0,No Anomaly
+Federal Bank,2026-03-31,False,False,False,0,No Anomaly
+HDFC Bank,2017-03-31,False,False,False,0,No Anomaly
+HDFC Bank,2018-03-31,False,False,False,0,No Anomaly
+HDFC Bank,2019-03-31,False,False,False,0,No Anomaly
+HDFC Bank,2020-03-31,False,False,False,0,No Anomaly
+HDFC Bank,2021-03-31,False,False,False,0,No Anomaly
+HDFC Bank,2022-03-31,False,False,False,0,No Anomaly
+HDFC Bank,2023-03-31,False,False,False,0,No Anomaly
+HDFC Bank,2024-03-31,False,False,False,0,No Anomaly
+HDFC Bank,2025-03-31,False,False,False,0,No Anomaly
+HDFC Bank,2026-03-31,False,False,False,0,No Anomaly
+I O B,2017-03-31,True,False,False,1,One Method Only
+I O B,2018-03-31,True,True,True,3,All Three Methods
+I O B,2019-03-31,True,False,False,1,One Method Only
+I O B,2020-03-31,True,True,True,3,All Three Methods
+I O B,2021-03-31,False,False,False,0,No Anomaly
+I O B,2022-03-31,False,False,False,0,No Anomaly
+I O B,2023-03-31,False,False,False,0,No Anomaly
+I O B,2024-03-31,False,False,False,0,No Anomaly
+I O B,2025-03-31,False,False,False,0,No Anomaly
+I O B,2026-03-31,False,False,False,0,No Anomaly
+ICICI Bank,2017-03-31,True,False,False,1,One Method Only
+ICICI Bank,2018-03-31,True,False,False,1,One Method Only
+ICICI Bank,2019-03-31,True,True,False,2,Two Methods
+ICICI Bank,2020-03-31,False,False,False,0,No Anomaly
+ICICI Bank,2021-03-31,True,False,False,1,One Method Only
+ICICI Bank,2022-03-31,True,False,False,1,One Method Only
+ICICI Bank,2023-03-31,True,False,False,1,One Method Only
+ICICI Bank,2024-03-31,True,False,False,1,One Method Only
+ICICI Bank,2025-03-31,True,False,False,1,One Method Only
+ICICI Bank,2026-03-31,True,False,False,1,One Method Only
+IDBI Bank,2017-03-31,True,False,False,1,One Method Only
+IDBI Bank,2018-03-31,True,True,True,3,All Three Methods
+IDBI Bank,2019-03-31,True,True,True,3,All Three Methods
+IDBI Bank,2020-03-31,True,True,True,3,All Three Methods
+IDBI Bank,2021-03-31,False,False,False,0,No Anomaly
+IDBI Bank,2022-03-31,False,False,False,0,No Anomaly
+IDBI Bank,2023-03-31,False,False,False,0,No Anomaly
+IDBI Bank,2024-03-31,False,False,False,0,No Anomaly
+IDBI Bank,2025-03-31,False,False,False,0,No Anomaly
+IDBI Bank,2026-03-31,False,False,False,0,No Anomaly
+IDFC First Bank,2017-03-31,False,False,False,0,No Anomaly
+IDFC First Bank,2018-03-31,False,False,False,0,No Anomaly
+IDFC First Bank,2019-03-31,False,False,True,1,One Method Only
+IDFC First Bank,2020-03-31,True,True,True,3,All Three Methods
+IDFC First Bank,2021-03-31,False,False,False,0,No Anomaly
+IDFC First Bank,2022-03-31,False,False,False,0,No Anomaly
+IDFC First Bank,2023-03-31,False,False,False,0,No Anomaly
+IDFC First Bank,2024-03-31,False,False,False,0,No Anomaly
+IDFC First Bank,2025-03-31,False,False,False,0,No Anomaly
+IDFC First Bank,2026-03-31,False,False,False,0,No Anomaly
+Indian Bank,2017-03-31,False,False,False,0,No Anomaly
+Indian Bank,2018-03-31,False,False,False,0,No Anomaly
+Indian Bank,2019-03-31,False,False,False,0,No Anomaly
+Indian Bank,2020-03-31,False,False,False,0,No Anomaly
+Indian Bank,2021-03-31,False,False,False,0,No Anomaly
+Indian Bank,2022-03-31,False,False,False,0,No Anomaly
+Indian Bank,2023-03-31,False,False,False,0,No Anomaly
+Indian Bank,2024-03-31,False,False,False,0,No Anomaly
+Indian Bank,2025-03-31,False,False,False,0,No Anomaly
+Indian Bank,2026-03-31,False,False,False,0,No Anomaly
+IndusInd Bank,2017-03-31,False,False,False,0,No Anomaly
+IndusInd Bank,2018-03-31,False,False,False,0,No Anomaly
+IndusInd Bank,2019-03-31,False,False,False,0,No Anomaly
+IndusInd Bank,2020-03-31,False,False,False,0,No Anomaly
+IndusInd Bank,2021-03-31,False,False,False,0,No Anomaly
+IndusInd Bank,2022-03-31,False,False,False,0,No Anomaly
+IndusInd Bank,2023-03-31,False,False,False,0,No Anomaly
+IndusInd Bank,2024-03-31,False,False,False,0,No Anomaly
+IndusInd Bank,2025-03-31,False,False,False,0,No Anomaly
+IndusInd Bank,2026-03-31,False,False,False,0,No Anomaly
+Kotak Mah. Bank,2017-03-31,False,False,False,0,No Anomaly
+Kotak Mah. Bank,2018-03-31,False,False,False,0,No Anomaly
+Kotak Mah. Bank,2019-03-31,False,False,False,0,No Anomaly
+Kotak Mah. Bank,2020-03-31,False,False,False,0,No Anomaly
+Kotak Mah. Bank,2021-03-31,True,False,False,1,One Method Only
+Kotak Mah. Bank,2022-03-31,True,True,False,2,Two Methods
+Kotak Mah. Bank,2023-03-31,True,False,False,1,One Method Only
+Kotak Mah. Bank,2024-03-31,True,False,False,1,One Method Only
+Kotak Mah. Bank,2025-03-31,True,True,False,2,Two Methods
+Kotak Mah. Bank,2026-03-31,True,True,False,2,Two Methods
+Punjab Natl.Bank,2017-03-31,False,False,False,0,No Anomaly
+Punjab Natl.Bank,2018-03-31,True,True,False,2,Two Methods
+Punjab Natl.Bank,2019-03-31,True,False,False,1,One Method Only
+Punjab Natl.Bank,2020-03-31,False,False,False,0,No Anomaly
+Punjab Natl.Bank,2021-03-31,False,False,False,0,No Anomaly
+Punjab Natl.Bank,2022-03-31,False,False,False,0,No Anomaly
+Punjab Natl.Bank,2023-03-31,False,False,False,0,No Anomaly
+Punjab Natl.Bank,2024-03-31,False,False,False,0,No Anomaly
+Punjab Natl.Bank,2025-03-31,False,False,False,0,No Anomaly
+Punjab Natl.Bank,2026-03-31,False,False,False,0,No Anomaly
+SBI,2017-03-31,False,False,False,0,No Anomaly
+SBI,2018-03-31,False,False,False,0,No Anomaly
+SBI,2019-03-31,False,False,False,0,No Anomaly
+SBI,2020-03-31,False,False,False,0,No Anomaly
+SBI,2021-03-31,False,False,False,0,No Anomaly
+SBI,2022-03-31,False,False,False,0,No Anomaly
+SBI,2023-03-31,False,False,True,1,One Method Only
+SBI,2024-03-31,False,False,True,1,One Method Only
+SBI,2025-03-31,False,False,True,1,One Method Only
+SBI,2026-03-31,False,False,True,1,One Method Only
+Union Bank (I),2017-03-31,False,False,False,0,No Anomaly
+Union Bank (I),2018-03-31,True,True,False,2,Two Methods
+Union Bank (I),2019-03-31,False,False,False,0,No Anomaly
+Union Bank (I),2020-03-31,False,False,False,0,No Anomaly
+Union Bank (I),2021-03-31,False,False,False,0,No Anomaly
+Union Bank (I),2022-03-31,False,False,False,0,No Anomaly
+Union Bank (I),2023-03-31,False,False,False,0,No Anomaly
+Union Bank (I),2024-03-31,False,False,False,0,No Anomaly
+Union Bank (I),2025-03-31,False,False,False,0,No Anomaly
+Union Bank (I),2026-03-31,False,False,False,0,No Anomaly
+Yes Bank,2017-03-31,False,False,False,0,No Anomaly
+Yes Bank,2018-03-31,False,False,False,0,No Anomaly
+Yes Bank,2019-03-31,False,False,False,0,No Anomaly
+Yes Bank,2020-03-31,True,True,True,3,All Three Methods
+Yes Bank,2021-03-31,False,False,True,1,One Method Only
+Yes Bank,2022-03-31,False,False,False,0,No Anomaly
+Yes Bank,2023-03-31,False,False,False,0,No Anomaly
+Yes Bank,2024-03-31,False,False,False,0,No Anomaly
+Yes Bank,2025-03-31,False,False,False,0,No Anomaly
+Yes Bank,2026-03-31,False,False,False,0,No Anomaly
